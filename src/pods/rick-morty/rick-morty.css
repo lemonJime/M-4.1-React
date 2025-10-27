@@ -1,0 +1,338 @@
+@import url('https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&family=Creepster&display=swap');
+
+:root {
+  --yellow-green: #97ce4cff;
+  --maize: #f0e14aff;
+  --white: #fffef8;
+  --black: #050505ff;
+  --steel-pink: #c553dcff;
+  --moonstone: #44b0c1ff;
+}
+
+/* Lista de personajes */
+.rick-morty-list {
+  background-color: var(--black);
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+.rick-morty-title {
+  font-family: 'Creepster', cursive;
+  color: var(--yellow-green);
+  text-align: center;
+  font-size: 3.5rem;
+  margin-bottom: 40px;
+  text-shadow: 3px 3px 6px rgba(68, 176, 193, 0.5);
+}
+
+.characters-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.character-card {
+  background-color: #1a1a1a;
+  border: 2px solid var(--moonstone);
+  border-radius: 12px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 280px;
+  transition: all 0.3s ease;
+}
+
+.character-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(68, 176, 193, 0.4);
+  border-color: var(--yellow-green);
+}
+
+.character-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.character-info {
+  padding: 16px;
+}
+
+.character-name {
+  font-family: 'Chivo', sans-serif;
+  color: var(--black);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+}
+
+.character-details {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.chip {
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  font-family: 'Chivo', sans-serif;
+}
+
+.chip-alive {
+  background-color: var(--yellow-green);
+  color: var(--black);
+}
+
+.chip-dead {
+  background-color: var(--steel-pink);
+  color: var(--black);
+}
+
+.chip-unknown {
+  background-color: var(--maize);
+  color: var(--black);
+}
+
+.chip-species {
+  background-color: var(--moonstone);
+  color: var(--black);
+}
+
+.character-text {
+  font-family: 'Chivo', sans-serif;
+  color: var(--yellow-green);
+  font-size: 0.875rem;
+  margin-bottom: 8px;
+}
+
+.view-detail-btn {
+  background-color: var(--moonstone) !important;
+  color: var(--black) !important;
+  font-family: 'Chivo', sans-serif !important;
+  font-weight: 700 !important;
+  padding: 10px 24px !important;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-size: 1rem !important;
+  transition: all 0.3s ease !important;
+  width: 100%;
+}
+
+.view-detail-btn:hover {
+  background-color: var(--yellow-green) !important;
+  transform: scale(1.05);
+}
+
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.pagination-btn {
+  background-color: var(--moonstone);
+  color: var(--black);
+  font-family: 'Chivo', sans-serif;
+  font-weight: 700;
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background-color: var(--yellow-green);
+  transform: scale(1.05);
+}
+
+.pagination-btn:disabled {
+  background-color: #3a3a3a;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  font-family: 'Chivo', sans-serif;
+  color: var(--maize);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Detalle del personaje */
+.rick-morty-detail {
+  background-color: var(--black);
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+.back-btn {
+  margin-bottom: 32px;
+}
+
+.detail-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+@media (min-width: 900px) {
+  .detail-container {
+    flex-direction: row;
+  }
+}
+
+.detail-image-container {
+  flex: 0 0 40%;
+}
+
+.detail-image {
+  width: 100%;
+  border: 3px solid var(--moonstone);
+  border-radius: 12px;
+  display: block;
+}
+
+.detail-content {
+  flex: 1;
+}
+
+.detail-title {
+  font-family: 'Creepster', cursive;
+  color: var(--yellow-green);
+  font-size: 3rem;
+  margin-bottom: 16px;
+  text-shadow: 2px 2px 4px rgba(68, 176, 193, 0.5);
+}
+
+.detail-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.chip-large {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: 'Chivo', sans-serif;
+}
+
+.detail-info-box {
+  background-color: #1a1a1a;
+  border: 2px solid var(--moonstone);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.info-section {
+  margin-bottom: 24px;
+}
+
+.info-section:last-child {
+  margin-bottom: 0;
+}
+
+.info-header {
+  font-family: 'Chivo', sans-serif;
+  color: var(--maize);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-divider {
+  height: 2px;
+  background-color: var(--moonstone);
+  margin-bottom: 12px;
+}
+
+
+.detail-container .info-text {
+  font-family: 'Chivo', sans-serif !important;
+  color: var(--white) !important;
+  font-size: 1rem !important;
+  line-height: 1.6;
+}
+
+.info-label {
+  color: var(--yellow-green);
+  font-weight: 600;
+}
+
+.info-grid {
+  display: flex;
+  gap: 32px;
+}
+
+.info-item {
+  flex: 1;
+}
+
+.detail-date {
+  font-family: 'Chivo', sans-serif;
+  color: var(--yellow-green);
+  font-size: 0.875rem;
+  text-align: right;
+  margin-top: 24px;
+}
+
+.loading-container {
+  text-align: center;
+  padding: 80px 20px;
+  
+}
+.loading-text {
+  font-family: 'Chivo', sans-serif;
+  color: var(--maize);
+  font-size: 1.5rem;
+  margin-top: 20px;
+}
+
+.back-btn {
+  margin-bottom: 32px !important;
+  background-color: var(--moonstone) !important;
+  color: var(--black) !important;
+  font-family: 'Chivo', sans-serif !important;
+  font-weight: 700 !important;
+  padding: 10px 24px !important;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-size: 1rem !important;
+  transition: all 0.3s ease !important;
+}
+
+.back-btn:hover {
+  background-color: var(--yellow-green) !important;
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .rick-morty-title {
+    font-size: 2.5rem;
+  }
+  
+  .detail-title {
+    font-size: 2rem;
+  }
+  
+  .info-grid {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
