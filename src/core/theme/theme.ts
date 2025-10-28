@@ -3,11 +3,11 @@ import { createTheme } from '@mui/material/styles';
 export const theme = createTheme({
   palette: {
     primary: {
-      main: '#d90429', 
+      main: '#d90429', // fire-engine-red
       contrastText: '#ffffff',
     },
     secondary: {
-      main: '#ef233c', 
+      main: '#ef233c', // red-pantone
       contrastText: '#ffffff',
     },
     error: {

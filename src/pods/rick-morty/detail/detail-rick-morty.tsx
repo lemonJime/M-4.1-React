@@ -1,37 +1,12 @@
-import { Button, Container, Typography, Box, Card, CardMedia } from "@mui/material";
+import { Button, Container, Typography, Box } from "@mui/material";
 import React, { useState, useEffect } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
-import "./rick-morty.css";
-
-// TO-DO: CAMBIAR LAS INTERFACES A UN MODEL
-export interface CharacterData {
-  id: number;
-  name: string;
-  status: string;
-  species: string;
-  type: string;
-  gender: string;
-  origin: CharacterOrigin;
-  location: CharacterLocation;
-  image: string;
-  episode: string[];
-  url: string;
-  created: string;
-}
-
-export interface CharacterOrigin {
-  name: string;
-  url: string;
-}
-
-export interface CharacterLocation {
-  name: string;
-  url: string;
-}
+import { Character } from "../rick-morty.models";
+import "../rick-morty.css";
 
 export const DetailCharacterPage: React.FC = () => {
   const { id } = useParams();
-  const [character, setCharacter] = useState<CharacterData | null>(null);
+  const [character, setCharacter] = useState<Character | null>(null);
   const [loading, setLoading] = useState(true);
   const [searchParams] = useSearchParams(); 
   const pageFromUrl = searchParams.get("page") || "1";
@@ -82,7 +57,7 @@ export const DetailCharacterPage: React.FC = () => {
           </Typography>
           <Button 
             component={Link} 
-            to="/list-rick-morty" 
+            to="/rick-morty" 
             variant="contained"
             sx={{ mt: 3 }}
             className="back-btn"
@@ -99,7 +74,6 @@ export const DetailCharacterPage: React.FC = () => {
       <Container maxWidth="lg">
         <Button
           component={Link}
-          //to="/list-rick-morty"
           to={`/rick-morty?page=${pageFromUrl}`} 
           variant="outlined"
           className="back-btn"

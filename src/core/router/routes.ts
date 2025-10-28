@@ -14,6 +14,5 @@ export const ROUTES: AppRoutes = {
   detailRickMorty: '/detail-rick-morty/:id'
 };
 
-// Helper functions para rutas con parámetros
 export const getDetailRoute = (id: string | number) => `/detail/${id}`;
 export const getDetailRickMortyRoute = (id: string | number) => `/detail-rick-morty/${id}`;

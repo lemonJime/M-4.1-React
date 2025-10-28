@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
-import './detail.css';
+import "./detail.css";
+import { UserDetail } from "./detail.models";
 import {
   Box,
   Container,
@@ -13,21 +14,6 @@ import {
   Chip,
   Divider,
 } from "@mui/material";
-
-
-interface UserDetail {
-  login: string;
-  id: number;
-  avatar_url: string;
-  name: string;
-  company: string;
-  location: string;
-  bio: string;
-  blog: string;
-  public_repos: number;
-  followers: number;
-  following: number;
-}
 
 export const DetailPage: React.FC = () => {
   const { id } = useParams();
@@ -69,11 +55,7 @@ export const DetailPage: React.FC = () => {
         <Typography variant="h5" color="error">
           No se pudo cargar la información del usuario
         </Typography>
-        <Button
-          component={Link}
-          to="/list"
-          sx={{ mt: 3 }}
-        >
+        <Button component={Link} to="/list" sx={{ mt: 3 }}>
           Volver al listado
         </Button>
       </Container>
@@ -81,14 +63,12 @@ export const DetailPage: React.FC = () => {
   }
 
   return (
-    <Box className="detail-container" sx={{ minHeight: "100vh", bgcolor: "background.default", py: 4 }}>
+    <Box
+      className="detail-container"
+      sx={{ minHeight: "100vh", bgcolor: "background.default", py: 4 }}
+    >
       <Container maxWidth="md">
-        <Button
-          component={Link}
-          to="/list"
-          sx={{ mb: 3 }}
-          variant="outlined"
-        >
+        <Button component={Link} to="/list" sx={{ mb: 3 }} variant="outlined">
           Volver al listado
         </Button>
 
@@ -112,16 +92,16 @@ export const DetailPage: React.FC = () => {
               <Typography variant="h6" color="text.secondary" gutterBottom>
                 @{user.login}
               </Typography>
-              <Chip
-                label={`ID: ${user.id}`}
-                color="primary"
-                sx={{ mt: 1 }}
-              />
+              <Chip label={`ID: ${user.id}`} color="primary" sx={{ mt: 1 }} />
             </Box>
 
             {user.bio && (
               <Box sx={{ mb: 3 }}>
-                <Typography variant="body1" color="text.secondary" sx={{ textAlign: "center" }}>
+                <Typography
+                  variant="body1"
+                  color="text.secondary"
+                  sx={{ textAlign: "center" }}
+                >
                   {user.bio}
                 </Typography>
               </Box>

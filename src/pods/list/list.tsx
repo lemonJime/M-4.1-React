@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { useCompany } from "@/scenes"; 
+import { useCompany } from "@/scenes";
 import "./list.css";
 import {
   Box,
@@ -16,13 +16,9 @@ import {
   AppBar,
   Toolbar,
 } from "@mui/material";
-import { getDetailRoute } from "@/core"; 
+import { getDetailRoute } from "@/core";
+import { MemberEntity } from "./list.models";
 
-export interface MemberEntity {
-  id: string;
-  login: string;
-  avatar_url: string;
-}
 
 export const ListPage: React.FC = () => {
   const [members, setMembers] = React.useState<MemberEntity[]>([]);

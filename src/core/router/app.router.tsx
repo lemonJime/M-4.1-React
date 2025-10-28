@@ -12,8 +12,9 @@ import {
   DetailCharacterPage,
   OptionsPage,
 } from "@/pods";
-import { CompanyProvider } from "@/scenes";
-import { ROUTES } from "@/core/router";
+
+// import { ListPage } from "@/pods";
+import { ROUTES } from "./routes";
 
 export const AppRouter: react.FC = () => {
   return (

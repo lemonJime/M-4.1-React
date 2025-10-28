@@ -3,7 +3,6 @@
 :root {
   --yellow-green: #97ce4cff;
   --maize: #f0e14aff;
-  --white: #fffef8;
   --black: #050505ff;
   --steel-pink: #c553dcff;
   --moonstone: #44b0c1ff;
@@ -114,21 +113,8 @@
 }
 
 .view-detail-btn {
-  background-color: var(--moonstone) !important;
-  color: var(--black) !important;
-  font-family: 'Chivo', sans-serif !important;
-  font-weight: 700 !important;
-  padding: 10px 24px !important;
-  border-radius: 8px !important;
-  text-transform: none !important;
-  font-size: 1rem !important;
-  transition: all 0.3s ease !important;
   width: 100%;
-}
-
-.view-detail-btn:hover {
-  background-color: var(--yellow-green) !important;
-  transform: scale(1.05);
+  margin-top: 12px;
 }
 
 .pagination-container {
@@ -262,11 +248,10 @@
   margin-bottom: 12px;
 }
 
-
-.detail-container .info-text {
-  font-family: 'Chivo', sans-serif !important;
-  color: var(--white) !important;
-  font-size: 1rem !important;
+.info-text {
+  font-family: 'Chivo', sans-serif;
+  color: var(--maize);
+  font-size: 1rem;
   line-height: 1.6;
 }
 
@@ -295,8 +280,8 @@
 .loading-container {
   text-align: center;
   padding: 80px 20px;
-  
 }
+
 .loading-text {
   font-family: 'Chivo', sans-serif;
   color: var(--maize);
@@ -304,23 +289,6 @@
   margin-top: 20px;
 }
 
-.back-btn {
-  margin-bottom: 32px !important;
-  background-color: var(--moonstone) !important;
-  color: var(--black) !important;
-  font-family: 'Chivo', sans-serif !important;
-  font-weight: 700 !important;
-  padding: 10px 24px !important;
-  border-radius: 8px !important;
-  text-transform: none !important;
-  font-size: 1rem !important;
-  transition: all 0.3s ease !important;
-}
-
-.back-btn:hover {
-  background-color: var(--yellow-green) !important;
-  transform: scale(1.05);
-}
 
 @media (max-width: 600px) {
   .rick-morty-title {
