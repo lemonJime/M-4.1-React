@@ -18,6 +18,7 @@ import {
 } from "@mui/material";
 import { getDetailRoute } from "@/core";
 import { MemberEntity } from "./list.models";
+import { HomeButton } from "@/common";
 
 
 export const ListPage: React.FC = () => {
@@ -49,6 +50,7 @@ export const ListPage: React.FC = () => {
           <Typography variant="h6" component="div" sx={{ flexGrow: 1 }}>
             GitHub Organization Members
           </Typography>
+          <HomeButton variant="github" />
         </Toolbar>
       </AppBar>
 

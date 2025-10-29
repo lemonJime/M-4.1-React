@@ -11,6 +11,7 @@ import {
   Typography,
 } from "@mui/material";
 import { getDetailRickMortyRoute } from "@/core";
+import { HomeButton } from "@/common";
 import { Character, ApiResponse } from "../rick-morty.models";
 import "../rick-morty.css";
 
@@ -18,7 +19,7 @@ export const ListRickMortyPage: React.FC = () => {
   const [characters, setCharacters] = useState<Character[]>([]);
   const [totalPages, setTotalPages] = useState(0);
   const [cache, setCache] = useState<Record<number, Character[]>>({});
-  const [searchParams, setSearchParams] = useSearchParams(); 
+  const [searchParams, setSearchParams] = useSearchParams();
   console.log(`searchParams: ${searchParams}`);
   const currentPage = Number(searchParams.get("page") || "1");
 
@@ -76,7 +77,10 @@ export const ListRickMortyPage: React.FC = () => {
   return (
     <div className="rick-morty-list">
       <Container maxWidth="xl">
-        <h2 className="rick-morty-title">Rick and Morty Characters</h2>
+        <div className="header-container">
+          <HomeButton variant="rickmorty" />
+          <h2 className="rick-morty-title">Rick and Morty Characters</h2>
+        </div>
 
         <div className="characters-grid">
           {characters.map((character) => (
@@ -117,7 +121,9 @@ export const ListRickMortyPage: React.FC = () => {
               <CardActions sx={{ padding: "0 16px 16px" }}>
                 <Button
                   component={Link}
-                  to={`${getDetailRickMortyRoute(character.id)}?page=${currentPage}`}
+                  to={`${getDetailRickMortyRoute(
+                    character.id
+                  )}?page=${currentPage}`}
                   variant="contained"
                   className="view-detail-btn"
                 >
