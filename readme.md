@@ -5,7 +5,7 @@ Un proyecto de React + TypeScript + Vite que permite explorar miembros de organi
 
 ## Descripción del Proyecto
 
-Este proyecto fue desarrollado como parte de un trabajo académico donde se implementaron dos funcionalidades principales:
+Este proyecto fue desarrollado como parte de Laboratorio del Módulo 4 de React - Básico, donde se implementaron dos funcionalidades principales:
 
 1. **GitHub Organization Members**: Búsqueda y visualización de miembros de organizaciones de GitHub
 2. **Rick and Morty Characters**: Exploración de personajes de la serie animada
