@@ -140,12 +140,11 @@
   transform: translateY(-4px);
 }
 
-/* Avatar */
+
 .list-container .MuiAvatar-root {
   border: 3px solid #d90429 !important;
 }
 
-/* Typography body */
 .list-container .MuiTypography-body1 {
   font-family: 'Google Sans Code', sans-serif !important;
   color: #2b2d42 !important;

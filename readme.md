@@ -49,7 +49,7 @@ src/
 └── scenes/          # Context providers y estilos globales
 ```
 
-## 🎯 Funcionalidades Destacadas
+## Funcionalidades Destacadas
 
 ### GitHub Explorer
 - Búsqueda de organizaciones en tiempo real
